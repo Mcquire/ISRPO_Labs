@@ -1,0 +1,18 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# build
+bin/
+obj/
+Debug/
+Release/
+
+# временные
+*.log
+*.tmp
+*.ipch
+*.pch
